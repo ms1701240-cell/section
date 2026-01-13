@@ -1,0 +1,13 @@
+.team-card {
+    transition: transform 0.3s ease, shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+.team-card img {
+    object-fit: cover;
+    height: 350px;
+}
